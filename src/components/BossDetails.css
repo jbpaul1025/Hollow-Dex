@@ -1,0 +1,45 @@
+.boss-details {
+    background-color: #28313d;
+    color: white;
+    border: 1px solid #566273;
+    border-radius: 10px;
+    padding: 30px;
+    max-width: 800px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+.details-image {
+    display: block;
+    width: 100%;
+    max-height: 250px;
+    object-fit: contain;
+    margin: 20px auto;
+}
+
+.boss-details h1 {
+    text-align: center;
+}
+
+.boss-details h2 {
+    border-bottom: 1px solid #566273;
+    padding-bottom: 8px;
+    margin-top: 25px;
+}
+
+.boss-details li {
+    margin-bottom: 8px;
+}
+
+.boss-details button {
+    background-color: #3d536b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.boss-details button:hover {
+    background-color: #526e8d;
+}

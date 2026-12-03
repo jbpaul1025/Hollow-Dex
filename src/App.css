@@ -1,2 +1,59 @@
+:root {
+    --card-background: #1e232e;
+    --border-color: #414957;
+    --text-color: #e8eaf0;
+}
 
-/* Formatting handled by child components */
+.app {
+    text-align: center;
+    min-height: 100vh;
+    background-color: #171b22;
+    color: white;
+    padding: 30px;
+}
+
+.app > h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    font-weight: normal;
+    letter-spacing: 6px;
+    margin: 10px 0 25px;
+    text-shadow: 0 0 20px rgba(200, 220, 255, 0.25);
+}
+
+.compendium-title {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    margin: 25px 0 5px;
+}
+
+.category-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px auto;
+}
+
+.category-controls button {
+    width: 160px;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: #28313d;
+    color: white;
+    border: 1px solid #566273;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.category-controls button:hover {
+    background-color: #526e8d;
+}
+
+.category-controls button.active {
+    background-color: #3d536b;
+    border-color: white;
+}
