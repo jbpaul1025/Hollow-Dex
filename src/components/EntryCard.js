@@ -17,13 +17,14 @@ function EntryCard({
                 src={image}
                 alt={entry.name}
                 className="boss-image"
+                referrerPolicy="no-referrer"
             />
 
             <h2>{entry.name}</h2>
 
             <label
                 className="boss-checkbox"
-                onClick={(e) => e.stopPropagation()} // Prevents the click event from propagating to the card's onClick handler
+                onClick={(e) => e.stopPropagation()}
             >
                 <input
                     type="checkbox"

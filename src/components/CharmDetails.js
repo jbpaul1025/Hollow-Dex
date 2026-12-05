@@ -10,6 +10,7 @@ function CharmDetails({ charm, onBack }) {
                 src={charmImages[charm.slug]}
                 alt={charm.name}
                 className="details-image"
+                referrerPolicy="no-referrer"
             />
 
             <h1>{charm.name}</h1>
