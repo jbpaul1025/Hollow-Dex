@@ -10,7 +10,6 @@ function BossDetails({ boss, onBack }) {
                 src={bossImages[boss.slug]}
                 alt={boss.name}
                 className="details-image"
-                referrerPolicy="no-referrer"
             />
 
             <h1>{boss.name}</h1>

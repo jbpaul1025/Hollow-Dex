@@ -17,7 +17,6 @@ function EntryCard({
                 src={image}
                 alt={entry.name}
                 className="boss-image"
-                referrerPolicy="no-referrer"
             />
 
             <h2>{entry.name}</h2>
