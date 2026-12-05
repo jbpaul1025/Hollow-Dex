@@ -43,7 +43,7 @@ const charmImages = {
     'carefree-melody': 'https://static.wikia.nocookie.net/hollowknight/images/c/c4/Carefree_Melody.png',
     'grimmchild': 'https://static.wikia.nocookie.net/hollowknight/images/9/91/Grimmchild.png',
     'kingsoul': 'https://static.wikia.nocookie.net/hollowknight/images/3/34/Kingsoul.png',
-    'void-heart': 'https://static.wikia.nocookie.net/hollowknight/images/b/bb/Void_Heart.png'
+    'void-heart': 'https://cdn.wikimg.net/en/hkwiki/images/thumb/b/bb/Void_Heart.png/102px-Void_Heart.png'
 };
 
 export default charmImages;
